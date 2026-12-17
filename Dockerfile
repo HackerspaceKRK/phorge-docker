@@ -6,8 +6,8 @@ LABEL org.opencontainers.image.authors="alufers <alufers@wp.pl>"
 LABEL org.opencontainers.image.title="Phorge"
 LABEL org.opencontainers.image.description="Phorge is a Phabricator fork with a focus on performance and stability."
 
-ARG PHORGE_SHA=46cfb543beacf3a04e27f1edd0f1f705b353d850
-ARG ARCANIST_SHA=6214e656fcda303ce194c297f26090d8a70acc45
+ARG PHORGE_SHA=7e753498d430c39ae201f11022caa373dafef93c
+ARG ARCANIST_SHA=794f727faa34fed90164ec3b496e0df4e35624c8
 
 
 ENV GIT_USER=git
