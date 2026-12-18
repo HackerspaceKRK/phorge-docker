@@ -1,0 +1,13 @@
+diff --git a/src/applications/search/menuitem/PhabricatorEditEngineProfileMenuItem.php b/src/applications/search/menuitem/PhabricatorEditEngineProfileMenuItem.php
+index 34c915b41..69c6cce0b 100644
+--- a/src/applications/search/menuitem/PhabricatorEditEngineProfileMenuItem.php
++++ b/src/applications/search/menuitem/PhabricatorEditEngineProfileMenuItem.php
+@@ -21,7 +21,7 @@ final class PhabricatorEditEngineProfileMenuItem
+     return true;
+   }
+ 
+-  public function attachForm(PhabricatorEditEngineConfiguration $form) {
++  public function attachForm(?PhabricatorEditEngineConfiguration $form) {
+     $this->form = $form;
+     return $this;
+   }
